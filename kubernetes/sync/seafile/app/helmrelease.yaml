@@ -143,7 +143,7 @@ spec:
           mariadb:
             image:
               repository: mariadb
-              tag: "13.0@sha256:0e4bb0f339feba125d1154fbacd36c16ec8518f52e44e1f82ecec7d6771caf39"
+              tag: "13.1@sha256:396c449ce655b679f6abca2ecbcf7c2dfe1df233b3f22d83f2db17d5fcd1006c"
             env:
               MYSQL_ROOT_PASSWORD:
                 valueFrom:
