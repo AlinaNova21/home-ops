@@ -11,8 +11,8 @@ spec:
     mediaType: application/vnd.cncf.helm.chart.content.v1.tar+gzip
     operation: copy
   ref:
-    tag: 0.10.21
-    digest: sha256:d422789dc444fea52f03a4a5f0c5ed44aad962fd27ae5b60355876745a07b442
+    tag: 0.11.3
+    digest: sha256:b321978a4bea0130c93f589bc1665174d1b1f692f529074ed823ceb67a75e8f6
   url: oci://ghcr.io/home-operations/charts/kopiur
   verify:
     provider: cosign
