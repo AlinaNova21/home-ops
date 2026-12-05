@@ -229,7 +229,7 @@ spec:
           memcached:
             image:
               repository: memcached
-              tag: 1.6-alpine@sha256:6d687bc26426d092694743054fc674fc54d3c161fefa1ad20b54192f8580a8c1
+              tag: 1.6-alpine@sha256:9924dbe5afe16c70bec5e61ff080891a2d7717c4b8ff0326982d0c3639dfd673
             args:
               - "-m"
               - "256"
