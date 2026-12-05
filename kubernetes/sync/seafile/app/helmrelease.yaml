@@ -194,7 +194,7 @@ spec:
           redis:
             image:
               repository: redis
-              tag: 8.10-alpine@sha256:0bf6577d7774e592b29d093e3ac9390eb91e13d72c21e506afce736de5e0eeb0
+              tag: 8.10-alpine@sha256:8685dec4bd1a1a8957f9dd07e9b61221c5b6fcf3d338e734838a71a1e522bb24
             probes:
               liveness:
                 enabled: true
