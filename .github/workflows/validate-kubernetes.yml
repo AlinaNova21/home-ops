@@ -35,7 +35,7 @@ jobs:
 
       - name: Run flate test
         if: steps.filter.outputs.kubernetes == 'true'
-        uses: home-operations/flate/action@07f60adfbd9468ae050e7818a939ea5a4fe0817f # main
+        uses: home-operations/flate/action@c520a3ecef055536f5976c8f11fd24bea9986f51 # main
         with:
           command: test all --path ./kubernetes
 
