@@ -11,6 +11,6 @@ spec:
     mediaType: application/vnd.cncf.helm.chart.content.v1.tar+gzip
     operation: copy
   ref:
-    tag: 0.1.136
-    digest: sha256:de0dbe544401af0fb5aad57be1e0726f1ad26dc4f0a69eb2b37760fe97c88d68
+    tag: 0.1.137
+    digest: sha256:31235d2a37c31211c76af6b0f8bb1f9012ab83923b3d552046f1f5ec0d713e60
   url: oci://ghcr.io/project-zot/helm-charts/zot
