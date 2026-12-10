@@ -11,6 +11,6 @@ spec:
     mediaType: application/vnd.cncf.helm.chart.content.v1.tar+gzip
     operation: copy
   ref:
-    tag: 1.9.3
-    digest: sha256:da69a5e0e549fe272ce13f0eb7dd2b4a2143d0924d408e0f29b4506d6e46ddd6
+    tag: 1.10.1
+    digest: sha256:6f8228d0f6828ae86956ac0654d64d5687b6cfc61af41dc163f69e42f1599058
   url: oci://docker.io/envoyproxy/gateway-helm
