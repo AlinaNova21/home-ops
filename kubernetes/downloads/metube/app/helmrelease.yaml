@@ -47,7 +47,7 @@ spec:
           metube:
             image:
               repository: ghcr.io/alexta69/metube
-              tag: 2026.10.27@sha256:845a67373a9f9e62b88e5f9067867202200d63db3615a051acbd77b09e86b9ce
+              tag: 2026.12.11@sha256:e8a00e0db8304c255a6f4b8e27a203658ea8fa68fd1e94cb0a5d974d8cfa9f03
             env:
               TZ: "America/Chicago"
               CHOWN_DIRS: "false"
