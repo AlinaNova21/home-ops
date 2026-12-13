@@ -34,7 +34,7 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Run flate
-        uses: home-operations/flate/action@4537e401b2e850e4469ac14ca89fd5fe08871dfd # main
+        uses: home-operations/flate/action@e0c48970290c38c0f368cf201fa1033aaa08d7d1 # main
         with:
           command: build all --path ./kubernetes -o json
           output-file: doc-site/public/flate-output.json
