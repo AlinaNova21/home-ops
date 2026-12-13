@@ -35,7 +35,7 @@ spec:
           mailpit:
             image:
               repository: axllent/mailpit
-              tag: v1.31.6@sha256:23fe39e81bde596a918000b3135c0f85dc8bb4c9ea6be274b051143f3e300387
+              tag: v1.35.1@sha256:1f1a10999bb1ff72519f4d2693b1e08d878dd90f3beeb6abb5ecf1889f960721
               pullPolicy: Always
             env:
               MP_MAX_MESSAGES: 5000
