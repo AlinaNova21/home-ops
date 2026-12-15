@@ -31,7 +31,7 @@ spec:
           trilium-echo:
             image:
               repository: ghcr.io/triliumnext/trilium
-              tag: v0.105.0@sha256:1d8492b82e461f9d8cba1acab2bf89d0182821318a1fc1277656e688a6fb4ee4
+              tag: v0.108.1@sha256:a07b23d5e68fa2d685c7eb1bae5d95165a4935911cb09664511ef3bf9c1a23e0
             env:
               TZ: America/Chicago
               # Second Trilium instance (single user: echo, notes.superstar.gay).
