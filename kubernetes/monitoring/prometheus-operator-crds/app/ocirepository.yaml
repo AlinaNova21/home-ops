@@ -11,6 +11,6 @@ spec:
     mediaType: application/vnd.cncf.helm.chart.content.v1.tar+gzip
     operation: copy
   ref:
-    tag: "32.0.2"
-    digest: sha256:c6f0462f6834e509597bb3b1d5fed432292fc7e23d6dfc660f26b75e8142f9aa
+    tag: "34.0.0"
+    digest: sha256:1278dd0907f8826c2062e5d6bc081fd3b41bb6a10ec7e144aedf0dab010fb783
   url: oci://ghcr.io/prometheus-community/charts/prometheus-operator-crds
