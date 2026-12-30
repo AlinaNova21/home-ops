@@ -38,7 +38,7 @@ spec:
           app:
             image:
               repository: binwiederhier/ntfy
-              tag: v2.32.0@sha256:59250e1d8be2ee2186c4560322f625faef22ace380331f05b63f8842dbd62602
+              tag: v2.41.0@sha256:08ef0c00ff7d0d6b2bbd706944fdd3e0da30f317905426ffbc76c3d73d33cb90
               pullPolicy: Always
             args:
               - serve
