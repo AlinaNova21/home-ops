@@ -48,7 +48,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: flux-operator-mcp
-          image: ghcr.io/controlplaneio-fluxcd/flux-operator-mcp:v0.61.0@sha256:b253ef07502413bcad89d8fb8f9c01d3cfa070331698323fbd8fe0ae9cfa1cb4
+          image: ghcr.io/controlplaneio-fluxcd/flux-operator-mcp:v0.66.0@sha256:1a216bed2a583132d105aee7271f1e470a781cb4d738659476221359e8699804
           args:
             - serve
             - --transport
