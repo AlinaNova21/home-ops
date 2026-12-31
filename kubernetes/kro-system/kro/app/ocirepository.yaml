@@ -11,6 +11,6 @@ spec:
     mediaType: application/vnd.cncf.helm.chart.content.v1.tar+gzip
     operation: copy
   ref:
-    tag: 0.9.4
-    digest: sha256:4e8de4d34b7e2c3cede958e140e26cd6d34a377062e63caf355a636d2bf4a67c
+    tag: 0.11.0
+    digest: sha256:0dcc64f7339e84450bd0ac9e66f3b443032ff13c71857339b1baa6e2c8698d77
   url: oci://registry.k8s.io/kro/charts/kro
