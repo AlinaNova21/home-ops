@@ -31,7 +31,7 @@ spec:
           trilium:
             image:
               repository: ghcr.io/triliumnext/trilium
-              tag: v0.105.0@sha256:1d8492b82e461f9d8cba1acab2bf89d0182821318a1fc1277656e688a6fb4ee4
+              tag: v0.109.1@sha256:132c068676b4b2ccdc24bab0ef685452dc175d9ef2ea44a8f4c24d5b12e36095
             env:
               TZ: America/Chicago
               # Trilium runs the container as root and drops to node (uid/gid
